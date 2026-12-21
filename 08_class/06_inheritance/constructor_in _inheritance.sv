@@ -7,8 +7,9 @@ class parent;
 endclass
 
 class child extends parent;
-  int b;       // here it call the parent new() implicitly we can also call explicitly
+  int b;       
   function new();
+    //super.new(); ---> here it call the parent new() implicitly we can also call explicitly using super.new()
     b = 200;
     $display("Child constructor");
   endfunction
