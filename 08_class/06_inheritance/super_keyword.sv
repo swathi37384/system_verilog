@@ -9,7 +9,7 @@ endclass
 class child extends parent;
 
   function void display();
-    super.display();
+    super.display(); //---> if super is not given then parent display does not printed
     $display("Child display");
   endfunction
 
