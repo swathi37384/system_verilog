@@ -13,7 +13,6 @@ class student;
   function void copy(student s);
     this.id=s.id;
     this.marks=s.marks;
-    this.addr=new();
     this.addr.door_no=s.addr.door_no;
     
   endfunction
