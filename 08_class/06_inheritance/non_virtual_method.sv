@@ -21,6 +21,7 @@ module tb;
   parent p1;
   initial begin
     c1 = new();
+    p1 = c1;
     p1.display(); //--> without virtual method resolved using handle name 
   end
 
