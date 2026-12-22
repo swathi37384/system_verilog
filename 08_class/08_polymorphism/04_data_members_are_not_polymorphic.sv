@@ -1,3 +1,5 @@
+//Data members are not polymorphic because their access is resolved at compile time based on the handle's declared type,
+//whereas virtual methods support runtime polymorphism based on the actual object type.
 class parent;
   int data = 10;
 endclass
