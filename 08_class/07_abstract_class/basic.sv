@@ -1,6 +1,6 @@
 virtual class parent;
   
-  pure virtual function void display(); // if not pure compilation error
+  pure virtual function void display(); // if not pure compilation error because normal virtual method need body
     
 endclass
     
