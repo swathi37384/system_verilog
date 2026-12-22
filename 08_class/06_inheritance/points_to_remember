@@ -1,0 +1,5 @@
+1. Parent constructor executes before child constructor.
+2. super accesses parent functionality.
+3. Virtual methods enable runtime polymorphism.
+4. Virtual classes cannot be instantiated.
+5. Pure virtual methods must eventually be implemented before instantiating a concrete class
