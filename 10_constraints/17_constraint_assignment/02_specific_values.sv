@@ -1,4 +1,4 @@
-// constraints that generate specific values 25,27,30,36,40,45 
+// Write a constraint to generate specific values: 25, 27, 30, 36, 40, 45.
 class constraints;
   rand bit [7:0]data;
   
