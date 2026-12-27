@@ -1,4 +1,4 @@
-//32 bit variable that has 12 non consecutive 1's 
+//Write a constraint for a 32-bit variable such that exactly 12 non-consecutive 1's are generated. 
 class constraints;
   rand bit [31:0]data;
   
