@@ -7,7 +7,7 @@ class transaction;
       bins low={[0:5]};
       bins  mid={[6:9]};
       bins high={[10:15]};
-      ignore_bins reserved ={0,15};
+      ignore_bins reserved ={7,8};
     }
   endgroup
   
@@ -47,5 +47,5 @@ data=10
 data=14
 data=0
 data=8
-coverage=100.00%
+coverage=66.67%
 */
